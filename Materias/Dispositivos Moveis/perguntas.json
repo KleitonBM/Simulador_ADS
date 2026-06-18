@@ -86,18 +86,7 @@
       { "text": "Todas as alternativas estão corretas" }
     ],
     "Resposta": "Uma aplicação Web que implementa certas especicações técnicas e, em versões mais atuais, sobretudo da plataforma Android, executa em um browser oculto."
-  },
-  {
-    "question": "",
-    "options": [
-      { "text": "" },
-      { "text": "" },
-      { "text": "" },
-      { "text": "" },
-      { "text": "" }
-    ],
-    "Resposta": ""
-  },
+  }, 
   {
     "question": "Dado o componente abaixo, avalie as armativas.<br><img src='./Img_perguntas/DSM1.png'><br>Avalie as seguintes asserções abaixo:<br>I- O hook useEect será executado sempre que um botão seja clicado<br>PORQUE<br>II- O valor do objeto mudou, muda a cada clique em qualquer botão pois a referência do objeto foi alterada em memória.<br>É correto o que se arfima em:",
     "options": [
@@ -353,18 +342,6 @@
     "Resposta": "I e V somente."
   },
   {
-    "question": "Dado o componente abaixo:<br>Considere um App que tem um Drawer Navigator que renderiza primeiro o componete HomeScreen. E estando nesta tela, ao se clicar no botão somar, navega-se para a tela ResultScreen (Figura 1), levando consigo os valores que estão nos dois TextInput. E ao se clicar no botão OPEN DRAWER, abre-se o menu (Figura 2). Caso se clique no menu DetailSomar a tela ResultSrceen é renderizada (Figura 3). Esta tela deve efetuar a soma dos valores digitados no TextInput, exibir o resultado a frente do texto 'Soma', e ao se clicar no botão VOLTAR, o resultado é passado de volta para a tela HomeScreen que exibe o valor depois do texto 'Resultado da Soma:'.,<br><img src='./Img_perguntas/DSMQUE1.png'><br>Abaixo segue o código do componente HomeScreen:<br><img src='./Img_perguntas/DSMQUE1.2.png'><br>Ao clicar no botão VOLTAR na tela ResultScreen, o valor da soma é passado de volta para Tela HomeScreen, mas o valor inicial digitado nos campos TextInput permanecem. Para se evitar isso, ao voltar da ResultScreen, estes campos devem ser apagados e preenchidos com zero. Para tal, foi usado o Hook use Effect.<br>Avalie as afirmativas abaixo:<br>I- Ao voltar da tela ResultScreen os campos TextInput estão zerados<br>II- O valor passado para ResultScreen será o valor do primeiro TextInput, com o valor digitado do segundo TextInput.<br>III- Ao voltar da tela ResultScreen somente o primeiro TextInput (valor1) estará zerado<br>IV- Ao voltar da tela ResultScreen somente o segundo TextInput (valor2) estará zerado<br>V-O valor passado para ResultScreen será o valor digitado no primeito TextInput, com o valor constante do segundo TextInput.<br>É correto o que se afirma em:",
-    
-    "options": [
-       { "text": "I e II somente" },
-      { "text": "II e V somente." },
-      { "text": "III e V somente." },
-      { "text": "I e V somente" },
-      { "text": "IV e V somente." }
-    ],
-    "Resposta": "I e II somente"
-  },
-  {
     "question": "Abaixo tem um componente:<br>Foi gerado o número ímpar aleatório entre o número digitado no TextInput e 65.<br>O número é gerado após se clicar no botão.<br><img src='./Img_perguntas/DSMQUE2.png'>Qual das funções abaixo gera um número aleatório ímpar entre número digitado no TextInput (novoMin) e 65 (max), sendo que os extremos podem ser considerados",
     "options": [
       { "text": "OP - <br><img src='./Img_perguntas/DSMQUE2A.png'>" },
@@ -374,6 +351,72 @@
       { "text": "OP - <br><img src='./Img_perguntas/DSMQUE2E.png'>" }
     ],
     "Resposta": "OP - <br><img src='./Img_perguntas/DSMQUE2A.png'>"
+  },
+   {
+    "question": "O que é o \"Play Store\" no contexto do desenvolvimento Android?",
+    "options": [
+      { "text": "Um editor de código" },
+      { "text": "Uma biblioteca de classes" },
+      { "text": "Uma ferramenta de depuração" },
+      { "text": "Uma plataforma de distribuição de aplicativos" },
+      { "text": "Um emulador de dispositivos" }
+    ],
+    "Resposta": "Uma plataforma de distribuição de aplicativos"
+  },
+  {
+    "question": "O que são componentes principais do React Native?",
+    "options": [
+      { "text": "Componentes que fornecem acesso aos recursos nativos da plataforma, como câmera, geolocalização, etc." },
+      { "text": "Componentes que são escritos em linguagens nativas da plataforma, como Java, Swift, etc." },
+      { "text": "Componentes que são fornecidos pelo React Native e podem ser usados em qualquer plataforma, como View, Text, Button, etc." },
+      { "text": "Componentes que são criados pelo usuário a partir de outros componentes do React Native, como App, Header, Footer, etc." },
+      { "text": "Componentes que são usados para gerenciar o estado e os dados do aplicativo, como Redux, MobX, etc." }
+    ],
+    "Resposta": "Componentes que são fornecidos pelo React Native e podem ser usados em qualquer plataforma, como View, Text, Button, etc."
+  },
+  {
+    "question": "Qual das seguintes opções NÃO é um conceito principal do React?",
+    "options": [
+      { "text": "Componentes" },
+      { "text": "JSX" },
+      { "text": "Adereços" },
+      { "text": "Estado" },
+      { "text": "Herança" }
+    ],
+    "Resposta": "Herança"
+  },
+   {
+    "question": "Qual das seguintes opções NÃO é uma maneira comum de classificar as guidelines?",
+    "options": [
+      { "text": "Por plataforma" },
+      { "text": "Por área de foco" },
+      { "text": "Por público-alvo" },
+      { "text": "Por nível de detalhe" },
+      { "text": "Por cor preferida" }
+    ],
+    "Resposta": "Por cor preferida"
+  },
+  {
+    "question": "Qual das seguintes afirmações melhor descreve o desenvolvimento híbrido?",
+    "options": [
+      { "text": "É uma abordagem que usa tecnologias web padrão para criar um único aplicativo que só pode ser executado em uma plataforma móvel específica." },
+      { "text": "É uma abordagem que usa tecnologias web padrão para criar vários aplicativos que podem ser executados em diferentes plataformas móveis." },
+      { "text": "É uma abordagem que usa tecnologias web padrão para criar um único aplicativo que pode ser executado em diferentes plataformas móveis." },
+      { "text": "É uma abordagem que não permite economizar tempo e esforço, criando um aplicativo de alta qualidade de forma mais econômica e eficiente." },
+      { "text": "É uma abordagem que não usa tecnologias web padrão para criar aplicativos." }
+    ],
+    "Resposta": "É uma abordagem que usa tecnologias web padrão para criar um único aplicativo que pode ser executado em diferentes plataformas móveis."
+  },
+  {
+    "question": "Qual das seguintes afirmações melhor descreve um aplicativo para smartphone?",
+    "options": [
+      { "text": "É um programa que só pode ser baixado em um computador desktop." },
+      { "text": "É um programa que pode ser baixado em um smartphone ou tablet e executado nele para realizar diferentes tarefas, como jogar jogos, se comunicar com outras pessoas, gerenciar tarefas e muito mais." },
+      { "text": "É um programa que não pode ser encontrado em lojas de aplicativos, como a App Store ou a Google Play Store." },
+      { "text": "É um programa que só pode ser usado em dispositivos não móveis, como desktops ou laptops." },
+      { "text": "É um programa que não pode ser baixado ou instalado em dispositivos móveis." }
+    ],
+    "Resposta": "É um programa que pode ser baixado em um smartphone ou tablet e executado nele para realizar diferentes tarefas, como jogar jogos, se comunicar com outras pessoas, gerenciar tarefas e muito mais."
   }
   
 ]
